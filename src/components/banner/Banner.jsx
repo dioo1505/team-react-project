@@ -4,7 +4,8 @@ const Banner = () => {
   return (
     <div>
       Banner page
-      {/* Iskandar */}
+      {/* Asadbek */}
+      <h1>Salom teacher nima gapla</h1>
     </div>
   )
 }
